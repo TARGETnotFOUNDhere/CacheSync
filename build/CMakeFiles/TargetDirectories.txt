@@ -1,0 +1,3 @@
+/Users/lakshyapurohit/Desktop/kiro dsa C++/CacheSync/build/CMakeFiles/CacheSync.dir
+/Users/lakshyapurohit/Desktop/kiro dsa C++/CacheSync/build/CMakeFiles/edit_cache.dir
+/Users/lakshyapurohit/Desktop/kiro dsa C++/CacheSync/build/CMakeFiles/rebuild_cache.dir
